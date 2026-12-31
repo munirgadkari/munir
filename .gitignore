@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.generated/
+.sites-runtime/
+*.log
+.env*
+.DS_Store
+.openai/
